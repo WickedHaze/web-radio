@@ -1,0 +1,17 @@
+.ctrl {
+  display: inline-flex;
+  height: 2.5rem;
+  min-width: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.625rem;
+  border: 1px solid #334155;
+  background: #1e293b;
+  padding: 0 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1;
+  transition: background 120ms ease, border-color 120ms ease, opacity 120ms ease;
+}
+.ctrl:hover { background: #334155; }
+.ctrl.active { border-color: #10b981; background: #064e3b; color: #d1fae5; }
+.ctrl:disabled { opacity: 0.4; cursor: not-allowed; }
